@@ -30,7 +30,34 @@
 
 ## 2. 서비스 아키텍처
 
-<!-- 이미지 영역: 브라우저 → Next.js → Express → PostgreSQL 구성도 -->
+```mermaid
+flowchart LR
+    browser["브라우저"]
+
+    subgraph app["P Join · npm workspaces"]
+        web["Next.js · React<br/>웹 화면 · /api 요청 전달"]
+        api["Express · Node.js<br/>인증 · 비즈니스 로직"]
+        prisma["Prisma<br/>데이터베이스 접근"]
+    end
+
+    db[("PostgreSQL")]
+
+    browser -->|"웹 페이지 · /api 요청"| web
+    web -->|"API_INTERNAL_URL"| api
+    api --> prisma
+    prisma --> db
+
+    classDef client fill:#f1f5f9,stroke:#64748b,color:#0f172a;
+    classDef service fill:#eff6ff,stroke:#3b82f6,color:#1e3a8a;
+    classDef database fill:#f0fdf4,stroke:#22c55e,color:#14532d;
+    class browser client;
+    class web,api,prisma service;
+    class db database;
+```
+
+브라우저는 웹과 같은 출처의 `/api`로 요청하고, Next.js가 서버 전용 `API_INTERNAL_URL`에 지정된 Express API로 전달합니다. API는 Prisma를 통해 PostgreSQL에 접근합니다.
+
+[앱 구조 및 실행 방법](https://github.com/commit-us/p-join-app#readme)
 
 ## 3. 기술 스택
 
