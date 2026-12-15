@@ -36,7 +36,7 @@ flowchart LR
     browser["브라우저"]
 
     subgraph app["P Join · npm workspaces"]
-        web["Next.js · React<br/>웹 화면 · /api 요청 전달"]
+        web["Next.js · React<br/>웹 화면<br/>/api 요청 전달  "]
         api["Express · Node.js  <br/>인증 · 비즈니스 로직  "]
         prisma["Prisma<br/>데이터베이스 접근"]
     end
