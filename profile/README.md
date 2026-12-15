@@ -31,19 +31,16 @@
 ## 2. 서비스 아키텍처
 
 ```mermaid
-flowchart LR
+%%{init: {"flowchart": {"htmlLabels": false}}}%%
+flowchart TD
     browser["브라우저"]
-
-    subgraph app["P Join · npm workspaces"]
-        web["Next.js · React<br/>웹 화면 · /api 요청 전달"]
-        api["Express · Node.js<br/>인증 · 비즈니스 로직"]
-        prisma["Prisma<br/>데이터베이스 접근"]
-    end
-
+    web["Next.js / React"]
+    api["Express / Node.js"]
+    prisma["Prisma"]
     db[("PostgreSQL")]
 
-    browser -->|"웹 페이지 · /api 요청"| web
-    web -->|"API_INTERNAL_URL"| api
+    browser --> web
+    web --> api
     api --> prisma
     prisma --> db
 
