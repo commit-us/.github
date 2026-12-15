@@ -16,7 +16,7 @@
 
 이름·기술 스택·모집 상태로 공고를 찾고, 관심 공고를 북마크에 저장합니다.
 
-<!-- 이미지 영역: 프로젝트 목록과 상세 화면 -->
+![프로젝트 목록: 검색, 모집 상태 및 기술 스택 필터](https://raw.githubusercontent.com/commit-us/.github/main/profile/img/project-list.png)
 
 ### 지원 및 참여 현황
 
