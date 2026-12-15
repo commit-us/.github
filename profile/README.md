@@ -1,34 +1,32 @@
-# P Join
+<div align="center">
 
-**팀 프로젝트에 함께할 사람을 찾고, 협업을 시작하는 곳**
+<h1>P Join</h1>
+
+<p><strong>팀 프로젝트에 함께할 사람을 찾고, 협업을 시작하는 곳</strong></p>
 
 [![P Join 배너](./img/banner.png)](https://p-join.hajun.dev)
 
-[서비스 바로가기](https://p-join.hajun.dev)
+**[서비스 바로가기 ↗](https://p-join.hajun.dev)**
 
-> 배운 기술을 실제 프로젝트에 써 보고 싶어도, 관심사와 기술 스택이 맞는 팀을 찾기는 쉽지 않습니다. 함께할 사람을 모집하는 쪽에서도 프로젝트를 소개하고, 지원자를 검토하고, 합류 여부를 전달해야 합니다.
->
-> P Join은 이 두 흐름을 연결하는 팀 프로젝트 모집 서비스입니다. 참여자는 관심 있는 프로젝트를 찾아 지원하고, 모집자는 프로젝트를 소개하고 함께할 팀원을 결정할 수 있습니다. **Commit Us**는 함께 만들고 싶은 아이디어가 실제 팀 프로젝트로 이어지도록 P Join을 개발합니다.
+</div>
 
-## 1. 주요 기능 및 화면
+<br>
 
-### 프로젝트 탐색
+배운 기술을 실제 프로젝트에 써 보고 싶어도, 관심사와 기술 스택이 맞는 팀을 찾기는 쉽지 않습니다. 함께할 사람을 모집하는 쪽에서도 프로젝트를 소개하고, 지원자를 검토하고, 합류 여부를 전달해야 합니다.
 
-이름·기술 스택·모집 상태로 공고를 찾고, 관심 공고를 북마크에 저장합니다.
+P Join은 이 두 흐름을 연결하는 팀 프로젝트 모집 서비스입니다. 참여자는 관심 있는 프로젝트를 찾아 지원하고, 모집자는 프로젝트를 소개하고 함께할 팀원을 결정할 수 있습니다. **Commit Us**는 함께 만들고 싶은 아이디어가 실제 팀 프로젝트로 이어지도록 P Join을 개발합니다.
 
-### 지원 및 참여 현황
+<br>
 
-프로젝트에 지원하고, 내 대시보드에서 지원 결과와 참여 중인 프로젝트를 확인합니다.
+## 주요 기능
 
-<!-- 이미지 영역: 지원 화면과 내 대시보드 -->
+| 프로젝트 탐색 | 지원 및 참여 현황 | 팀원 모집 |
+| :--- | :--- | :--- |
+| 이름·기술 스택·모집 상태로 공고를 찾고, 관심 공고를 북마크에 저장합니다. | 프로젝트에 지원하고, 내 대시보드에서 지원 결과와 참여 중인 프로젝트를 확인합니다. | 모집 공고를 등록하고 지원자를 검토해 승인하거나 거절합니다. |
 
-### 팀원 모집
+<br>
 
-모집 공고를 등록하고 지원자를 검토해 승인하거나 거절합니다.
-
-<!-- 이미지 영역: 프로젝트 등록과 지원자 관리 화면 -->
-
-## 2. 서비스 아키텍처
+## 서비스 아키텍처
 
 ```mermaid
 %%{init: {"themeVariables": {"fontSize": "14px"}, "flowchart": {"padding": 24}}}%%
@@ -60,7 +58,9 @@ flowchart LR
 
 [앱 구조 및 실행 방법](https://github.com/commit-us/p-join-app#readme)
 
-## 3. 기술 스택
+<br>
+
+## 기술 스택
 
 #### Frontend
 
@@ -114,10 +114,16 @@ flowchart LR
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
 ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white)
 
+<details>
+<summary>버전 확인 기준</summary>
+
 패키지 버전은 [앱 저장소의 잠금 파일](https://github.com/commit-us/p-join-app/blob/main/package-lock.json), Node.js는 [.nvmrc](https://github.com/commit-us/p-join-app/blob/main/.nvmrc), npm은 [packageManager 설정](https://github.com/commit-us/p-join-app/blob/main/package.json)을 기준으로 표기했습니다. PostgreSQL은 [로컬 DB 구성](https://github.com/commit-us/p-join-app/blob/main/docker-compose.yml), Kafka·Debezium은 [로컬 채팅 구성](https://github.com/commit-us/p-join-app/blob/main/docker-compose.chat.yml)의 이미지 버전입니다.
 
+</details>
 
-## 4. 팀 소개
+<br>
+
+## 팀 소개
 
 **Commit Us** · P Join을 만드는 팀
 
@@ -130,7 +136,9 @@ flowchart LR
 | 정선우 |  |  | [GitHub](https://github.com/wjdtjsdn1994-boop) |
 | 정하준 |  |  | [GitHub](https://github.com/dev-hajun) |
 
-## 5. 저장소 및 프로젝트 문서
+<br>
+
+## 저장소 및 프로젝트 문서
 
 | 링크 | 내용 |
 | --- | --- |
