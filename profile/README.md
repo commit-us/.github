@@ -125,8 +125,8 @@ flowchart LR
 | --- | --- | --- | --- |
 | 강교진 |  | [#142](https://github.com/commit-us/p-join-app/pull/142) | [GitHub](https://github.com/kj37kang) |
 | 고민선 |  | [#132](https://github.com/commit-us/p-join-app/pull/132) | [GitHub](https://github.com/min8808) |
-| 김리온 | 회원가입·로그인·세션 인증, Google SSO·GitHub 연동, 프로필·회원탈퇴 및 공통 헤더 구현 | [#147](https://github.com/commit-us/p-join-app/pull/147) | [GitHub](https://github.com/onlyrion-dotcom) |
-| 송정현 | 프로젝트 문의·지원 채팅 및 파일 첨부 구현, 지원자 관리·알림센터 개선 및 공통 UI 정리 | [#152](https://github.com/commit-us/p-join-app/pull/152), [#158](https://github.com/commit-us/p-join-app/pull/158) | [GitHub](https://github.com/git-hyo) |
+| 김리온 | 인증인가, 유저 | [#147](https://github.com/commit-us/p-join-app/pull/147) | [GitHub](https://github.com/onlyrion-dotcom) |
+| 송정현 |  | [#152](https://github.com/commit-us/p-join-app/pull/152), [#158](https://github.com/commit-us/p-join-app/pull/158) | [GitHub](https://github.com/git-hyo) |
 | 정선우 |  |  | [GitHub](https://github.com/wjdtjsdn1994-boop) |
 | 정하준 |  |  | [GitHub](https://github.com/dev-hajun) |
 
