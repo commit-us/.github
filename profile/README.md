@@ -62,12 +62,59 @@ flowchart LR
 
 ## 3. 기술 스택
 
-| 영역 | 기술 |
-| --- | --- |
-| 프런트엔드 | ![Next.js App Router](https://img.shields.io/badge/Next.js%20App%20Router-000000?style=flat-square&logo=nextdotjs&logoColor=white) ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![TanStack Query](https://img.shields.io/badge/TanStack%20Query-FF4154?style=flat-square&logo=reactquery&logoColor=white) |
-| 백엔드 | ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white) ![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white) |
-| 데이터베이스 | ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white) |
-| 개발 환경 | ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![npm workspaces](https://img.shields.io/badge/npm%20workspaces-CB3837?style=flat-square&logo=npm&logoColor=white) ![Docker Compose](https://img.shields.io/badge/Docker%20Compose-2496ED?style=flat-square&logo=docker&logoColor=white) |
+### Frontend
+
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Next.js App Router 16.4.6](https://img.shields.io/badge/Next.js%20App%20Router%2016.4.6-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
+![React 19.3.1](https://img.shields.io/badge/React%2019.3.1-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![TanStack Query 5.108.6](https://img.shields.io/badge/TanStack%20Query%205.108.6-FF4154?style=for-the-badge&logo=reactquery&logoColor=white)
+![React Markdown 10.1.0](https://img.shields.io/badge/React%20Markdown%2010.1.0-000000?style=for-the-badge&logo=markdown&logoColor=white)
+
+### Backend
+
+![Node.js 24.22.3](https://img.shields.io/badge/Node.js%2024.22.3-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Express 5.3.0](https://img.shields.io/badge/Express%205.3.0-000000?style=for-the-badge&logo=express&logoColor=white)
+![Argon2 0.45.2](https://img.shields.io/badge/Argon2%200.45.2-4053D6?style=for-the-badge)
+![Multer 2.5.0](https://img.shields.io/badge/Multer%202.5.0-EF6C00?style=for-the-badge)
+![Sharp 0.35.6](https://img.shields.io/badge/Sharp%200.35.6-99CC00?style=for-the-badge&logo=sharp&logoColor=black)
+![dotenv 16.6.1](https://img.shields.io/badge/dotenv%2016.6.1-ECD53F?style=for-the-badge&logo=dotenv&logoColor=black)
+![SSE](https://img.shields.io/badge/SSE-2563EB?style=for-the-badge)
+
+### Database
+
+![PostgreSQL 18.7](https://img.shields.io/badge/PostgreSQL%2018.7-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![Prisma 7.10.1](https://img.shields.io/badge/Prisma%207.10.1-2D3748?style=for-the-badge&logo=prisma&logoColor=white)
+![pg 8.23.1](https://img.shields.io/badge/pg%208.23.1-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+
+### Messaging
+
+![Apache Kafka 3.9.1](https://img.shields.io/badge/Apache%20Kafka%203.9.1-231F20?style=for-the-badge&logo=apachekafka&logoColor=white)
+![Debezium Connect 3.0.8.Final](https://img.shields.io/badge/Debezium%20Connect%203.0.8.Final-8C3BFF?style=for-the-badge)
+![KafkaJS 2.2.4](https://img.shields.io/badge/KafkaJS%202.2.4-231F20?style=for-the-badge&logo=apachekafka&logoColor=white)
+
+### Development & Infra
+
+![npm workspaces 12.2.3](https://img.shields.io/badge/npm%20workspaces%2012.2.3-CB3837?style=for-the-badge&logo=npm&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Docker Compose](https://img.shields.io/badge/Docker%20Compose-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![ESLint 9.39.5](https://img.shields.io/badge/ESLint%209.39.5-4B32C3?style=for-the-badge&logo=eslint&logoColor=white)
+
+### Testing
+
+![Vitest 5.1.2](https://img.shields.io/badge/Vitest%205.1.2-6E9F18?style=for-the-badge&logo=vitest&logoColor=white)
+![Node.js Test Runner 24.22.3](https://img.shields.io/badge/Node.js%20Test%20Runner%2024.22.3-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![React Testing Library 16.3.3](https://img.shields.io/badge/React%20Testing%20Library%2016.3.3-E33332?style=for-the-badge&logo=testinglibrary&logoColor=white)
+![user-event 14.6.14](https://img.shields.io/badge/user--event%2014.6.14-E33332?style=for-the-badge&logo=testinglibrary&logoColor=white)
+![jsdom 31.0.1](https://img.shields.io/badge/jsdom%2031.0.1-F7DF1E?style=for-the-badge)
+![Supertest 7.3.2](https://img.shields.io/badge/Supertest%207.3.2-4A5568?style=for-the-badge)
+
+### Collaboration
+
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
+
+패키지 버전은 [앱 저장소의 잠금 파일](https://github.com/commit-us/p-join-app/blob/main/package-lock.json), Node.js는 [.nvmrc](https://github.com/commit-us/p-join-app/blob/main/.nvmrc), npm은 [packageManager 설정](https://github.com/commit-us/p-join-app/blob/main/package.json)을 기준으로 표기했습니다. PostgreSQL은 [로컬 DB 구성](https://github.com/commit-us/p-join-app/blob/main/docker-compose.yml), Kafka·Debezium은 [로컬 채팅 구성](https://github.com/commit-us/p-join-app/blob/main/docker-compose.chat.yml)의 이미지 버전입니다.
 
 
 ## 4. 팀 소개
